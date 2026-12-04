@@ -1,6 +1,6 @@
 ---
-title: "Dating Apps for Couples: What to Actually Look For in 2026"
-description: "Most dating apps are built for singles. If you're a couple looking to meet other people together, here's what separates a good couples app from a bad one."
+title: "Dating Apps for Couples: What to Look For in 2026"
+description: "Couple profiles, partner verification, mutual matching and privacy: the features that separate a good dating app for couples from one built only for singles."
 publishedAt: "2026-08-20"
 category: "Couples"
 tags: ["couples", "app features", "guide", "worldwide"]

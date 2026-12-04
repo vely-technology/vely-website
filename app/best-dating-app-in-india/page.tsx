@@ -3,9 +3,9 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Best Dating Apps in India (2026): Top Picks for Singles & Couples",
+  title: "Best Dating Apps in India (2026) for Singles & Couples",
   description:
-    "Searching for the best dating apps in India? See what matters in 2026: nearby discovery, mutual matching, safety controls, and couple profiles. Vely is free on Android.",
+    "What to look for in a dating app in India in 2026: real profiles nearby, mutual matching, safety tools for women, and couple profiles. Vely is free on Android.",
   keywords: [
     "best dating apps in India",
     "best dating app in India",

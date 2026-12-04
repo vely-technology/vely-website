@@ -3,7 +3,7 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Married Dating App for Couples (Free): Meet Other Couples Together",
+  title: "Free Dating App for Married Couples to Meet Others",
   description:
     "Vely is a free married dating app for couples who want to meet other couples and singles together. One joint profile, private likes, mutual matching, and safety tools. Android.",
   keywords: [
