@@ -97,8 +97,6 @@ const config: SeoPageConfig = {
     },
   ],
   relatedLinks: [
-    { href: "/dating-app-in-london/", label: "Dating app in London" },
-    { href: "/dating-app-in-manchester/", label: "Dating app in Manchester" },
     { href: "/dating-app-for-couples-in-uk/", label: "Dating app for couples in the UK" },
     { href: "/feeld-alternative/", label: "Vely as a Feeld alternative" },
   ],

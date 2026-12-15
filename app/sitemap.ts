@@ -6,6 +6,27 @@ export const dynamic = "force-static";
 
 const SITE_UPDATED_AT = new Date("2026-11-12");
 
+// Pages changed after SITE_UPDATED_AT. Add a route here with the date you change it,
+// so the sitemap tells Google which pages are actually new.
+const ROUTE_UPDATED_AT: Record<string, string> = {
+  "/feeld-alternative": "2026-12-15",
+  "/3fun-alternative": "2026-12-15",
+  "/nymph-alternative": "2026-12-15",
+  "/blog/best-feeld-3fun-nymph-alternatives": "2026-12-15",
+  "/dating-app-for-couples-in-us": "2026-12-15",
+  "/dating-app-for-couples-in-uk": "2026-12-15",
+  "/dating-app-for-couples-in-canada": "2026-12-15",
+  "/dating-app-for-couples-in-australia": "2026-12-15",
+  "/dating-app-for-singles-in-uk": "2026-12-15",
+  "/dating-app-for-singles-in-canada": "2026-12-15",
+  "/dating-app-for-singles-in-australia": "2026-12-15",
+  "/dating-app-for-singles-in-philippines": "2026-12-04",
+  "/best-dating-app-in-india": "2026-12-04",
+  "/dating-app-for-married-couples": "2026-12-04",
+};
+const updatedAt = (route: string) =>
+  ROUTE_UPDATED_AT[route] ? new Date(ROUTE_UPDATED_AT[route]) : SITE_UPDATED_AT;
+
 const staticRoutes = [
   "",
   "/about",
@@ -26,9 +47,6 @@ const seoRoutes = [
   "/safe-dating-app-for-women",
   "/safe-dating-app-in-india",
   "/dating-tips-for-introverts",
-  "/dating-app-in-thailand",
-  "/dating-app-in-bangkok",
-  "/dating-app-in-pattaya",
   // New pages
   "/open-minded-dating-app",
   "/couples-dating-app",
@@ -39,18 +57,6 @@ const seoRoutes = [
   "/dating-app-for-couples-in-canada",
   "/dating-app-for-singles-in-canada",
   "/singles-and-couples-dating-app",
-  "/dating-app-in-singapore",
-  "/dating-app-in-new-york-city",
-  "/dating-app-in-san-francisco",
-  "/dating-app-in-austin",
-  "/dating-app-in-sydney",
-  "/dating-app-in-melbourne",
-  "/dating-app-in-brisbane",
-  "/dating-app-in-perth",
-  "/dating-app-in-london",
-  "/dating-app-in-manchester",
-  "/dating-app-in-toronto",
-  "/dating-app-in-vancouver",
   "/dating-app-for-couples-in-australia",
   "/dating-app-for-singles-in-australia",
   "/dating-app-for-couples-in-philippines",
@@ -76,7 +82,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const seo: MetadataRoute.Sitemap = seoRoutes.map((route) => ({
     url: `${SITE_URL}${route === "" ? "/" : route + "/"}`,
-    lastModified: SITE_UPDATED_AT,
+    lastModified: updatedAt(route),
     changeFrequency: "monthly",
     priority: 0.85,
   }));
@@ -95,7 +101,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getIndexablePosts();
   const blogPosts: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${SITE_URL}/blog/${post.slug}/`,
-    lastModified: new Date(post.publishedAt),
+    lastModified: ROUTE_UPDATED_AT[`/blog/${post.slug}`]
+      ? new Date(ROUTE_UPDATED_AT[`/blog/${post.slug}`])
+      : new Date(post.publishedAt),
     changeFrequency: "monthly",
     priority: 0.8,
   }));

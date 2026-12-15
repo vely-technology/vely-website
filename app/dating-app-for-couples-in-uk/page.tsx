@@ -94,8 +94,6 @@ const config: SeoPageConfig = {
     },
   ],
   relatedLinks: [
-    { href: "/dating-app-in-london/", label: "Dating app in London" },
-    { href: "/dating-app-in-manchester/", label: "Dating app in Manchester" },
     { href: "/dating-app-for-singles-in-uk/", label: "Dating app for singles in the UK" },
     { href: "/dating-app-for-married-couples/", label: "Dating app for married couples" },
   ],

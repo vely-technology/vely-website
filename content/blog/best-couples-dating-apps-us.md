@@ -21,7 +21,7 @@ Couples in the US can choose from mainstream dating apps, focused open-minded co
 
 Vely is designed for singles and couples who want a straightforward local discovery experience. Create an individual or joint profile, express interest privately, and chat after a mutual match.
 
-Compare the [Vely couples dating app](/dating-app-for-couples-in-us/) with the [Vely vs Feeld guide](/blog/vely-vs-feeld/).
+Compare the [Vely couples dating app](/dating-app-for-couples-in-us/) with the [Vely vs Feeld comparison](/feeld-alternative/).
 
 ## Choose by your goal
 

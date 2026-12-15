@@ -97,8 +97,6 @@ const config: SeoPageConfig = {
     },
   ],
   relatedLinks: [
-    { href: "/dating-app-in-toronto/", label: "Dating app in Toronto" },
-    { href: "/dating-app-in-vancouver/", label: "Dating app in Vancouver" },
     { href: "/dating-app-for-singles-in-canada/", label: "Dating app for singles in Canada" },
     { href: "/dating-app-for-married-couples/", label: "Dating app for married couples" },
   ],

@@ -32,7 +32,7 @@ Look for blocking, reporting, profile controls, and clear adults-only policies. 
 
 Vely supports joint couple profiles as well as individual profiles. Couples can discover nearby singles or couples, express interest privately, and chat after a mutual match. The app is free to download on Android and is designed for dating, friendship, and open-minded social discovery.
 
-Explore the [Vely dating app for couples](/dating-app-for-couples/) or read the [Vely vs Feeld comparison](/blog/vely-vs-feeld/).
+Explore the [Vely dating app for couples](/dating-app-for-couples/) or read the [Vely vs Feeld comparison](/feeld-alternative/).
 
 ## How to choose
 

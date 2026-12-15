@@ -29,10 +29,6 @@ export const locationLinks = [
   { href: "/dating-app-for-couples-in-canada/", label: "Canada" },
   { href: "/dating-app-for-couples-in-australia/", label: "Australia" },
   { href: "/dating-app-for-couples-in-philippines/", label: "Philippines" },
-  { href: "/dating-app-in-london/", label: "London" },
-  { href: "/dating-app-in-toronto/", label: "Toronto" },
-  { href: "/dating-app-in-sydney/", label: "Sydney" },
-  { href: "/dating-app-in-new-york-city/", label: "New York" },
 ];
 
 export const features = [

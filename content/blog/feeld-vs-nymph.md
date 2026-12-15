@@ -57,7 +57,7 @@ Both offer verification, blocking and reporting. Neither can check who someone i
 
 ## A third option: Vely
 
-If your real goal is to meet singles and couples nearby, and the non-monogamy framing of Feeld and Nymph feels like more than you need, Vely is a simpler fit. You join as a single or as a couple with one joint profile, discover people around you with location-based matching, like privately, and chat only after a mutual match. It is free on Android, 18+ only, and includes block, report and verification tools. Read the full [Vely vs Feeld](/blog/vely-vs-feeld/) and [Vely vs Nymph](/blog/vely-vs-nymph/) comparisons, or the roundup of [Feeld, 3Fun and Nymph alternatives](/blog/best-feeld-3fun-nymph-alternatives/).
+If your real goal is to meet singles and couples nearby, and the non-monogamy framing of Feeld and Nymph feels like more than you need, Vely is a simpler fit. You join as a single or as a couple with one joint profile, discover people around you with location-based matching, like privately, and chat only after a mutual match. It is free on Android, 18+ only, and includes block, report and verification tools. Read the full [Vely vs Feeld](/feeld-alternative/) and [Vely vs Nymph](/blog/vely-vs-nymph/) comparisons, or the roundup of [Feeld, 3Fun and Nymph alternatives](/blog/best-feeld-3fun-nymph-alternatives/).
 
 ## Verdict
 
