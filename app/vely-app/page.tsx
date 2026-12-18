@@ -3,9 +3,9 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Vely App: What It Is, How It Works and Where to Download",
+  title: "Vely App: What It Is, Pricing, Premium and How It Works",
   description:
-    "Vely is a free Android dating app for singles and couples. Learn what Vely is, how joint couple profiles and mutual matching work, and download it from Google Play.",
+    "Vely is a free Android dating app for singles and couples. Key facts in one place: what is free, Vely Premium plans, the invite-a-friend free week, safety and how to download it.",
   keywords: [
     "Vely",
     "Vely app",
@@ -67,11 +67,77 @@ const config: SeoPageConfig = {
     {
       heading: "How Vely works",
       paragraphs: [
-        "Discovery is location-based: you set a distance and Vely shows people inside it. Likes are private. A chat opens only when both sides have liked each other, which keeps unsolicited messages out of your inbox. Profiles are for adults only, couple profiles can verify the partner, and blocking and reporting are one tap away. An optional Premium subscription adds unlimited likes and lets you see who liked you.",
+        "Discovery is location-based: you set a distance and Vely shows people inside it. Likes are private. A chat opens only when both sides have liked each other, which keeps unsolicited messages out of your inbox. Profiles are for adults only, couple profiles can verify the partner, and blocking and reporting are one tap away. Free members get 30 likes a day. An optional Premium subscription adds unlimited likes, priority matching and lets you see who liked you; single women and couples with a woman see who liked them free.",
         "Vely is strongest today in India, the United States, Canada, the United Kingdom, Australia, the Philippines and Ghana, and works anywhere you can install it from Google Play. An iOS version is planned but not yet available.",
       ],
     },
   ],
+  comparisonTable: {
+    "heading": "Vely at a glance",
+    "intro": "Facts about the Vely app, checked against the current app (version 1.0.31) in December 2026. Prices are shown in Google Play in your local currency.",
+    "columns": [
+      "",
+      "Details"
+    ],
+    "rows": [
+      [
+        "What it is",
+        "A dating and social discovery app for singles and couples, made by MettaAi"
+      ],
+      [
+        "Who it is for",
+        "Adults 18+: singles, and couples (man and woman, two men, or two women) who share one profile"
+      ],
+      [
+        "Phones",
+        "Android, on Google Play (package com.vely.app). iPhone: planned, not available yet"
+      ],
+      [
+        "Price",
+        "Free to download. Discovery, matching and messaging are free"
+      ],
+      [
+        "Free likes",
+        "30 likes a day on the free plan"
+      ],
+      [
+        "How chat starts",
+        "Likes are private. A chat opens only after both people like each other; nobody can pay to message you first"
+      ],
+      [
+        "See who liked you",
+        "Free for single women and couples with a woman. Everyone else needs Premium"
+      ],
+      [
+        "Vely Premium",
+        "See who liked you, like them back instantly, unlimited likes, priority matching (shown higher in discovery) and priority support"
+      ],
+      [
+        "Premium plans",
+        "1 week, 1 month, 3 months or 6 months. Weekly and monthly plans renew until you cancel in Google Play"
+      ],
+      [
+        "Boost",
+        "A one-time purchase that shows your profile first to people nearby for 3 hours"
+      ],
+      [
+        "Invite friends",
+        "You and a friend you invite each get your first week of Premium free on a weekly or monthly plan, once per person. Google Play bills the plan after 7 days unless you cancel"
+      ],
+      [
+        "Safety",
+        "18+ age check at sign-up, partner confirmation for couple profiles (Couple verified badge), block and report on every profile and chat"
+      ],
+      [
+        "Delete your account",
+        "In the app: Settings, Delete Account. Delete now, or schedule deletion in 30 days and cancel any time before then"
+      ],
+      [
+        "Support",
+        "hello@joinvely.com or the form at joinvely.com/support"
+      ]
+    ]
+  },
   relatedLinks: [
     { href: "/dating-app-for-couples/", label: "Vely for couples" },
     { href: "/singles-and-couples-dating-app/", label: "Vely for singles and couples" },
@@ -123,6 +189,41 @@ const config: SeoPageConfig = {
       question: "Is Vely free to download?",
       answer:
         "Yes. Vely is free to download on Android. Core discovery, matching, and messaging features are free, with optional premium features available.",
+    },
+    {
+      question: "What does Vely Premium include and how much does it cost?",
+      answer:
+        "Vely Premium adds see who liked you, like them back instantly, unlimited likes, priority matching and priority support. You can choose a 1-week, 1-month, 3-month or 6-month plan; Google Play shows the price in your local currency. Weekly and monthly plans renew until you cancel in Google Play.",
+    },
+    {
+      question: "How does the invite-a-friend free week work?",
+      answer:
+        "Share your invite link from the Invite friends screen in the app. When your friend joins with it, you and your friend each get your first week of Premium free on a weekly or monthly plan. The free week is once per person. Google Play bills the plan when the 7 days end unless you cancel before then.",
+    },
+    {
+      question: "Who can see who liked them for free?",
+      answer:
+        "Single women and couples with a woman see who liked them free. Everyone else can see their likes with Vely Premium.",
+    },
+    {
+      question: "How many likes do I get for free?",
+      answer:
+        "Free members get 30 likes a day. Premium members get unlimited likes.",
+    },
+    {
+      question: "What is a Boost on Vely?",
+      answer:
+        "A Boost is a one-time purchase that shows your profile first to people nearby for 3 hours. If you buy another while one is running, it starts when the first one ends.",
+    },
+    {
+      question: "Can someone message me before we match?",
+      answer:
+        "No. Likes are private, and a chat opens only when both people have liked each other. There is no paid way to message someone first.",
+    },
+    {
+      question: "How do I delete my Vely account?",
+      answer:
+        "In the app, go to Settings, then Delete Account. You can delete it straight away, or schedule deletion in 30 days and cancel any time before then. You can also follow the steps at joinvely.com/delete-account.",
     },
   ],
   ctaHeading: "Get the Vely app on Android.",

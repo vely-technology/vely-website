@@ -10,6 +10,7 @@ const SITE_UPDATED_AT = new Date("2026-11-12");
 // so the sitemap tells Google which pages are actually new.
 const ROUTE_UPDATED_AT: Record<string, string> = {
   "/feeld-alternative": "2026-12-15",
+  "/vely-app": "2026-12-18",
   "/3fun-alternative": "2026-12-15",
   "/nymph-alternative": "2026-12-15",
   "/blog/best-feeld-3fun-nymph-alternatives": "2026-12-15",
