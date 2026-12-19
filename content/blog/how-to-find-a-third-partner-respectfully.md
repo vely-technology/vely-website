@@ -26,6 +26,6 @@ A third person should be able to build trust with each partner and make independ
 
 Keep early conversations inside the app, avoid sharing sensitive information, meet in public, and make sure everyone can leave comfortably. Vely supports couple profiles, nearby discovery, private likes, and mutual matching before chat.
 
-Read [what is a throuple](/blog/what-is-a-throuple/) and [Vely for couples](/dating-app-for-couples/).
+Comparing apps? See [the best app for couples looking for a third](/app-for-couples-looking-for-a-third/). Read [what is a throuple](/blog/what-is-a-throuple/) and [Vely for couples](/dating-app-for-couples/).
 
 [Try Vely on Google Play](https://play.google.com/store/apps/details?id=com.vely.app&utm_source=blog&utm_medium=throuple&utm_campaign=third_partner).

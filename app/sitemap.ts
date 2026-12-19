@@ -11,6 +11,7 @@ const SITE_UPDATED_AT = new Date("2026-11-12");
 const ROUTE_UPDATED_AT: Record<string, string> = {
   "/feeld-alternative": "2026-12-15",
   "/vely-app": "2026-12-18",
+  "/app-for-couples-looking-for-a-third": "2026-12-19",
   "/3fun-alternative": "2026-12-15",
   "/nymph-alternative": "2026-12-15",
   "/blog/best-feeld-3fun-nymph-alternatives": "2026-12-15",
@@ -42,6 +43,7 @@ const staticRoutes = [
 
 const seoRoutes = [
   "/vely-app",
+  "/app-for-couples-looking-for-a-third",
   "/best-dating-app-in-india",
   "/dating-app-for-couples",
   "/dating-app-for-singles-in-india",
