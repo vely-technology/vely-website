@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
-import { getIndexablePosts } from "@/lib/blog";
+import { getIndexablePosts, postModifiedAt } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 const SITE_UPDATED_AT = new Date("2026-11-12");
 
-// Pages changed after SITE_UPDATED_AT. Add a route here with the date you change it,
+// Pages changed after SITE_UPDATED_AT. Add a route here with the date you change it
+// (blog posts use updatedAt in their frontmatter instead),
 // so the sitemap tells Google which pages are actually new.
 const ROUTE_UPDATED_AT: Record<string, string> = {
   "/feeld-alternative": "2026-12-15",
@@ -14,7 +15,6 @@ const ROUTE_UPDATED_AT: Record<string, string> = {
   "/app-for-couples-looking-for-a-third": "2026-12-19",
   "/3fun-alternative": "2026-12-15",
   "/nymph-alternative": "2026-12-15",
-  "/blog/best-feeld-3fun-nymph-alternatives": "2026-12-15",
   // 24 Dec 2026: one page per country, rewritten for singles and couples.
   "/dating-app-for-couples-in-us": "2026-12-24",
   "/dating-app-for-couples-in-uk": "2026-12-24",
@@ -97,9 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getIndexablePosts();
   const blogPosts: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${SITE_URL}/blog/${post.slug}/`,
-    lastModified: ROUTE_UPDATED_AT[`/blog/${post.slug}`]
-      ? new Date(ROUTE_UPDATED_AT[`/blog/${post.slug}`])
-      : new Date(post.publishedAt),
+    lastModified: new Date(postModifiedAt(post)), // updatedAt in the post, else publishedAt
     changeFrequency: "monthly",
     priority: 0.8,
   }));

@@ -5,6 +5,7 @@ import {
   getAllPosts,
   getPostBySlug,
   getRelatedPosts,
+  postModifiedAt,
   formatDate,
 } from "@/lib/blog";
 import { Icon } from "@/components/icons";
@@ -38,6 +39,7 @@ export async function generateMetadata({
       description: post.seoDescription ?? post.description,
       url: `${SITE_URL}/blog/${post.slug}/`,
       publishedTime: post.publishedAt,
+      modifiedTime: postModifiedAt(post),
       authors: [post.author],
       images: post.image
         ? [{ url: `${SITE_URL}${post.image}`, width: 1200, height: 630, alt: post.title }]
@@ -69,7 +71,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: postModifiedAt(post),
     author: { "@type": "Organization", name: post.author, url: SITE_URL },
     publisher: {
       "@type": "Organization",

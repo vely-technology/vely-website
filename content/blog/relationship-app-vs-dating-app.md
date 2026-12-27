@@ -2,6 +2,7 @@
 title: "Hookup App vs Relationship App vs Dating App: Differences"
 description: "The real differences between hookup apps, dating apps and relationship apps: intent, matching and safety, plus a quick way to pick the right one for you."
 publishedAt: "2026-08-21"
+updatedAt: "2026-11-13"
 category: "Tips"
 tags: ["hookup app vs relationship app", "relationship app", "dating app", "social discovery", "guide"]
 image: "/blog/covers/relationship-app-vs-dating-app.jpg"

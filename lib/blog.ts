@@ -23,6 +23,8 @@ export interface PostMeta {
   /** Optional shorter meta description; the page itself shows `description`. */
   seoDescription?: string;
   publishedAt: string; // ISO date string, e.g. "2026-08-27"
+  /** Date of the last real content edit, if any (from git history, never the build date). */
+  updatedAt?: string;
   category: PostCategory;
   tags: string[];
   image: string;
@@ -72,6 +74,7 @@ function toPostMeta(slug: string, data: Record<string, unknown>, content: string
     description: text(data.description) ?? "",
     seoDescription: text(data.seoDescription),
     publishedAt: text(data.publishedAt) ?? "2026-01-01",
+    updatedAt: text(data.updatedAt),
     category: (data.category as PostCategory) ?? "Tips",
     tags: Array.isArray(data.tags) ? data.tags : [],
     image: resolveImage(data.image),
@@ -135,6 +138,11 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
 /** Posts worth listing and indexing (excludes placeholder posts). */
 export function getIndexablePosts(): PostMeta[] {
   return getAllPosts().filter((p) => p.indexable);
+}
+
+/** The one modified date for a post: schema dateModified, article:modified_time and sitemap lastmod. */
+export function postModifiedAt(post: PostMeta): string {
+  return post.updatedAt ?? post.publishedAt;
 }
 
 export function categorySlug(category: string): string {

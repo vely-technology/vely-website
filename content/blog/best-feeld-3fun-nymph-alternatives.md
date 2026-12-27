@@ -2,6 +2,7 @@
 title: "Apps Like 3Fun, Feeld & Nymph: 2026 Alternatives"
 description: "Looking for apps like 3Fun, Feeld or Nymph? Compare the main alternatives for couples and singles in 2026: features, safety and who each app suits."
 publishedAt: "2026-10-19"
+updatedAt: "2026-12-15"
 category: "Tips"
 tags: ["Feeld alternatives", "3Fun alternatives", "Nymph alternatives", "dating apps", "couples"]
 image: "/blog/covers/default.jpg"

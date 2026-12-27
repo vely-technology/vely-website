@@ -3,6 +3,7 @@ title: "Couples Meeting Couples: Safety Protocols for the First Meeting"
 description: "The safety considerations that change when two couples, or a couple and a single, meet for the first time: agreeing boundaries, the video call, choosing the place, check-ins and leaving well."
 seoDescription: "How to stay safe when couples meet for the first time: agreeing boundaries, the video call, choosing the place, check-ins and leaving well."
 publishedAt: "2026-11-10"
+updatedAt: "2026-11-13"
 category: "Safety"
 tags: ["couples", "group meeting", "safety", "boundaries", "first meeting"]
 image: "/blog/covers/meeting-safely-couples.jpg"

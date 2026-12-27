@@ -2,6 +2,7 @@
 title: "When to Move from Chat to Meeting in Person"
 description: "How long to chat before a first date, the signals that someone is ready, the signs you should wait, and how to suggest meeting without pressure."
 publishedAt: "2026-10-26"
+updatedAt: "2026-11-13"
 category: "Tips"
 tags: ["timing", "first date", "chat to date", "meeting in person", "dating tips"]
 image: "/blog/covers/when-to-meet-in-person.jpg"

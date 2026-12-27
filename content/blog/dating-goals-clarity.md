@@ -2,6 +2,7 @@
 title: "Getting Clear on Your Dating Goals: A 20-Minute Exercise"
 description: "A practical exercise to work out what you actually want from dating, how to write it into your profile, and how to filter matches by intent on dating apps."
 publishedAt: "2026-11-04"
+updatedAt: "2026-11-13"
 category: "Tips"
 tags: ["dating goals", "intentions", "clarity", "dating profile", "couples"]
 image: "/blog/covers/dating-goals-clarity.jpg"
