@@ -1,5 +1,6 @@
 ---
 title: "How Mutual Matching Makes Dating Apps Safer (and Why More Apps Should Use It)"
+seoTitle: "How Mutual Matching Makes Dating Apps Safer"
 description: "Mutual matching — where messages only open after both people express interest — is the most impactful safety feature a dating app can have. Here's why it works."
 publishedAt: "2026-08-15"
 category: "Safety"

@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 const SLUG = "app-for-couples-looking-for-a-third";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Best App for Couples Looking for a Third (2026): Vely vs Feeld vs 3Fun",
+  title: "Best App for Couples Looking for a Third (2026)",
   description:
     "Looking for a third as a couple? Compare Vely, Feeld and 3Fun on shared couple profiles, who can message you, what is free and verification. Vely is free on Android.",
   keywords: [

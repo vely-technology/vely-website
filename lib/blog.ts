@@ -17,6 +17,8 @@ export type PostCategory =
 export interface PostMeta {
   slug: string;
   title: string;
+  /** Optional shorter <title> tag text; the visible H1 always uses `title`. */
+  seoTitle?: string;
   description: string;
   publishedAt: string; // ISO date string, e.g. "2026-08-27"
   category: PostCategory;
@@ -58,6 +60,25 @@ function resolveImage(image: unknown): string {
   return DEFAULT_COVER;
 }
 
+/** Frontmatter + body -> PostMeta. One place, so listings, posts and the sitemap agree. */
+function toPostMeta(slug: string, data: Record<string, unknown>, content: string): PostMeta {
+  const text = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : undefined);
+  return {
+    slug,
+    title: text(data.title) ?? "Untitled",
+    seoTitle: text(data.seoTitle),
+    description: text(data.description) ?? "",
+    publishedAt: text(data.publishedAt) ?? "2026-01-01",
+    category: (data.category as PostCategory) ?? "Tips",
+    tags: Array.isArray(data.tags) ? data.tags : [],
+    image: resolveImage(data.image),
+    author: text(data.author) ?? "Vely Team",
+    readingTime: wordsPerMinute(content),
+    wordCount: countWords(content),
+    indexable: isIndexable(content),
+  };
+}
+
 function slugFromFilename(filename: string): string {
   return filename.replace(/\.mdx?$/, "");
 }
@@ -70,21 +91,8 @@ export function getAllPosts(): PostMeta[] {
   const posts: PostMeta[] = files.map((filename) => {
     const raw = fs.readFileSync(path.join(POSTS_DIR, filename), "utf-8");
     const { data, content } = matter(raw);
-    const slug = slugFromFilename(filename);
 
-    return {
-      slug,
-      title: data.title ?? "Untitled",
-      description: data.description ?? "",
-      publishedAt: data.publishedAt ?? "2026-01-01",
-      category: (data.category as PostCategory) ?? "Tips",
-      tags: Array.isArray(data.tags) ? data.tags : [],
-      image: resolveImage(data.image),
-      author: data.author ?? "Vely Team",
-      readingTime: wordsPerMinute(content),
-      wordCount: countWords(content),
-      indexable: isIndexable(content),
-    };
+    return toPostMeta(slugFromFilename(filename), data, content);
   });
 
   // Sort newest first
@@ -118,20 +126,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
 
   const contentHtml = processed.toString();
 
-  return {
-    slug,
-    title: data.title ?? "Untitled",
-    description: data.description ?? "",
-    publishedAt: data.publishedAt ?? "2026-01-01",
-    category: (data.category as PostCategory) ?? "Tips",
-    tags: Array.isArray(data.tags) ? data.tags : [],
-    image: resolveImage(data.image),
-    author: data.author ?? "Vely Team",
-    readingTime: wordsPerMinute(content),
-    wordCount: countWords(content),
-    indexable: isIndexable(content),
-    contentHtml,
-  };
+  return { ...toPostMeta(slug, data, content), contentHtml };
 }
 
 /** Posts worth listing and indexing (excludes placeholder posts). */

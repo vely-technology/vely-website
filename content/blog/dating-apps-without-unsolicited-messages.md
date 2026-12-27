@@ -1,5 +1,6 @@
 ---
 title: "Dating Apps Without Unsolicited Messages: Why Mutual Matching Matters"
+seoTitle: "Dating Apps Without Unsolicited Messages"
 description: "Learn how mutual matching, private likes, blocking, and reporting can reduce unwanted messages on dating apps for singles and couples."
 publishedAt: "2026-11-10"
 category: "Safety"

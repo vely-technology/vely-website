@@ -1,5 +1,6 @@
 ---
 title: "What Is Unicorn Hunting? Meaning, Concerns, and Respectful Dating"
+seoTitle: "What Is Unicorn Hunting? Meaning and Concerns"
 description: "Understand what unicorn hunting means, why some people criticize the dynamic, and how couples can approach dating a third person with honesty and respect."
 publishedAt: "2026-11-10"
 category: "Safety"

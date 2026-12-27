@@ -1,5 +1,6 @@
 ---
 title: "What Is Life Like in a Throuple? Daily Routines, Time, and Trust"
+seoTitle: "What Is Life Like in a Throuple?"
 description: "A practical guide to life in a throuple, including sharing time, individual space, decision-making, communication, family, and changing feelings."
 publishedAt: "2026-11-10"
 category: "Couples"

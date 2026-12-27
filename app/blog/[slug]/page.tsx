@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!post) return { title: "Post not found" };
 
   return {
-    title: post.title,
+    title: post.seoTitle ?? post.title,
     description: post.description,
     authors: [{ name: post.author }],
     robots: post.indexable ? undefined : { index: false, follow: true },

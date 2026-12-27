@@ -1,5 +1,6 @@
 ---
 title: "Dating Apps for Married Couples: What to Look For (and Which Apps Are Free)"
+seoTitle: "Dating Apps for Married Couples: What to Look For"
 description: "A practical guide to married couples dating sites and apps: joint profiles, privacy, free vs paid, mutual matching, boundaries, and how a couples app differs from a 'married dating' app."
 publishedAt: "2026-11-10"
 category: "Couples"

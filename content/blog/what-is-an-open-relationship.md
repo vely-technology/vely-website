@@ -1,5 +1,6 @@
 ---
 title: "What Is an Open Relationship? Meaning, Boundaries, and Communication"
+seoTitle: "What Is an Open Relationship? Meaning & Boundaries"
 description: "Understand what an open relationship means, how it differs from polyamory, and how couples can discuss boundaries, consent, privacy, and expectations."
 publishedAt: "2026-11-10"
 category: "Couples"
