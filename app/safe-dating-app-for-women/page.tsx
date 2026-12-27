@@ -88,6 +88,10 @@ const config: SeoPageConfig = {
       text: "Keep early conversations in the app and use block or report whenever needed.",
     },
   ],
+  relatedLinks: [
+    { href: "/safe-dating-app-in-india/", label: "Safe dating app in India" },
+    { href: "/safety/", label: "Safety on Vely" },
+  ],
   faqs: [
     {
       question: "Is Vely a safe dating app for women?",

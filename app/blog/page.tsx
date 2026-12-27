@@ -68,6 +68,32 @@ export default function BlogIndexPage() {
         </div>
       </section>
 
+      {/* ── All articles: plain links to every post, so none depends on "load more" ── */}
+      <section className="section">
+        <div className="shell">
+          <div className="section-heading">
+            <span className="eyebrow">ALL ARTICLES</span>
+            <h2>Every guide, by topic.</h2>
+          </div>
+          {CATEGORIES.map((cat) => {
+            const inCategory = posts.filter((p) => p.category === cat);
+            if (inCategory.length === 0) return null;
+            return (
+              <div key={cat} className="blog-discovery-links">
+                <span className="eyebrow">{cat}</span>
+                <ul className="post-related-list">
+                  {inCategory.map((p) => (
+                    <li key={p.slug}>
+                      <Link href={`/blog/${p.slug}/`}>{p.title}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
       {/* ── Category overview ── */}
       <section className="section section--tinted">
         <div className="shell">

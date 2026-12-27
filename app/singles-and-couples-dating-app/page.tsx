@@ -71,6 +71,7 @@ const config: SeoPageConfig = {
   ],
   relatedLinks: [
     { href: "/couples-dating-app/", label: "Couples dating app" },
+    { href: "/dating-app-for-30-plus-singles/", label: "Dating app for singles over 30" },
   ],
   faqs: [
     {

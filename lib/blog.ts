@@ -144,18 +144,35 @@ export function categorySlug(category: string): string {
 }
 
 export function getRelatedPosts(current: PostMeta, all: PostMeta[], limit = 3): PostMeta[] {
-  return all
-    .filter((p) => p.slug !== current.slug && p.indexable)
+  const candidates = all.filter((p) => p.slug !== current.slug && p.indexable);
+
+  // The posts just before and after this one in its category (oldest first, wrapping
+  // round). Every post in a category of 3 or more is then picked by at least two
+  // others, so no post depends on the noindex category pages for its links.
+  const ring = all
+    .filter((p) => p.indexable && p.category === current.category)
+    .sort((a, b) => a.publishedAt.localeCompare(b.publishedAt) || a.slug.localeCompare(b.slug));
+  const picked: PostMeta[] = [];
+  const i = ring.findIndex((p) => p.slug === current.slug);
+  if (i >= 0 && ring.length >= 3) {
+    for (const p of [ring[(i - 1 + ring.length) % ring.length], ring[(i + 1) % ring.length]]) {
+      if (!picked.includes(p)) picked.push(p);
+    }
+  }
+
+  // Fill the rest by score: shared category + shared tags.
+  const scored = candidates
+    .filter((p) => !picked.includes(p))
     .map((p) => {
-      // Score by shared category + shared tags
       let score = 0;
       if (p.category === current.category) score += 3;
       current.tags.forEach((t) => { if (p.tags.includes(t)) score += 1; });
       return { post: p, score };
     })
     .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
     .map((x) => x.post);
+
+  return [...picked, ...scored].slice(0, limit);
 }
 
 export function formatDate(iso: string): string {

@@ -89,6 +89,9 @@ const config: SeoPageConfig = {
       text: "When both of you are interested, a chat opens. No pressure, no spam — just a natural conversation to get to know each other.",
     },
   ],
+  relatedLinks: [
+    { href: "/dating-app-for-30-plus-singles/", label: "Dating app for singles over 30" },
+  ],
   faqs: [
     {
       question: "Is Vely available across India?",
