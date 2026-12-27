@@ -3,106 +3,121 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Dating App for Couples in Canada — Meet Other Couples",
+  title: "Dating App for Couples and Singles in Canada",
   description:
-    "Vely is the open-minded dating app for couples in Canada. Meet other couples nearby in Toronto, Vancouver, Montreal, Calgary, and beyond. GPS matching. Free on Android.",
+    "Vely is an Android dating app for couples and singles in Canada. Couples share one profile, likes are private, and chat opens after a mutual match. Note: the app is in English only.",
   keywords: [
     "dating app for couples in Canada",
     "couples dating app Canada",
-    "couples app Toronto",
-    "couples app Vancouver",
-    "couples app Montreal",
-    "couples app Calgary",
-    "meet couples near me Canada",
-    "open minded dating app Canada",
-    "couples dating app Toronto",
-    "couples app Vancouver",
+    "dating app for singles in Canada",
+    "meet couples Canada",
+    "open minded dating Canada",
   ],
   alternates: { canonical: `${SITE_URL}/dating-app-for-couples-in-canada/` },
   openGraph: {
-    title: "Dating App for Couples in Canada | Vely",
+    title: "Dating App for Couples and Singles in Canada | Vely",
     description:
-      "GPS dating for open-minded couples in Canada. Toronto, Vancouver, Montreal, Calgary, Quebec City and beyond. Mutual matching. Free on Android.",
+      "Couples share one profile and singles choose who they see. A conversation starts only after both say yes. Free on Android.",
     url: `${SITE_URL}/dating-app-for-couples-in-canada/`,
   },
 };
 
 const config: SeoPageConfig = {
-  breadcrumb: "Dating App for Couples in Canada",
+  breadcrumb: "Dating App for Couples and Singles in Canada",
   slug: "dating-app-for-couples-in-canada",
-  eyebrow: "FOR CANADIAN COUPLES",
-  heroHeading: "Open-minded dating for couples",
-  heroHighlight: "across Canada.",
-  heroSubtitle:
-    "Vely is the GPS-based dating app for open-minded couples in Canada. Discover other couples in Toronto, Vancouver, Montreal, Calgary, Quebec City, Winnipeg, Edmonton, Hamilton, and cities everywhere in between.",
-  statValue: "10",
-  statLabel: "Major Canadian cities with Vely communities",
-  whyHeading: "The couples app Canadian couples have been waiting for.",
+  eyebrow: "CANADA",
+  heroHeading: "Dating for couples and singles",
+  heroHighlight: "from Vancouver to Halifax.",
+  heroSubtitle: "Vely is an Android app where couples share one profile and singles decide who they want to meet. A conversation only starts after both sides say yes.",
+  statValue: "50 km",
+  statLabel: "Default search distance, which you can widen",
+  whyHeading: "How Vely fits dating in Canada.",
   benefits: [
     {
       icon: "compass",
-      title: "Real couples near you in Canada",
-      text: "GPS discovery shows real couple profiles in your Canadian city. Whether you're in Toronto, Vancouver, Montreal, or a smaller city, Vely finds other couples nearby.",
+      title: "Made for long distances",
+      text: "Towns in Canada can be far apart. Start with the 50 km default, and expand the search from the filters once you have seen everyone close by.",
     },
     {
       icon: "heart",
-      title: "All couple types welcome",
-      text: "M+F, M+M, F+F — every orientation is welcome on Vely. No assumptions about what you're looking for. You choose your connection style.",
+      title: "Couples and singles together",
+      text: "A couple gets one joint profile, whether they are a man and a woman, two men or two women. A single picks singles, couples or both.",
     },
     {
-      icon: "shield",
-      title: "Safe and mutual",
-      text: "Both sides match before chatting. Verified profiles, blocking, reporting — all built in. Adults only, 18+.",
+      icon: "spark",
+      title: "No cold messages",
+      text: "Likes stay hidden until they are mutual, and nobody can pay to message you before you match.",
     },
   ],
   steps: [
     {
-      title: "Create your couple profile",
-      text: "Sign up and build a joint couple profile. Add both partners' details, photos, and what kind of connections you're looking for.",
+      title: "Download on Android",
+      text: "Vely is on Google Play in Canada. There is no iPhone app yet.",
     },
     {
-      title: "Find couples near you",
-      text: "Browse couple profiles nearby. Use filters to find couples who share your interests and relationship style — from major cities to smaller towns.",
+      title: "Choose your profile type",
+      text: "Sign up as a single or as a couple. In a couple profile, the second partner confirms it to get the Couple verified badge.",
     },
     {
-      title: "Match and connect",
-      text: "When another couple likes you back, the chat opens. Connect at your own pace — from a message to meeting in person when you're ready.",
+      title: "Match, then message",
+      text: "When you like each other, the chat opens in the app.",
+    },
+  ],
+  contentSections: [
+    {
+      heading: "English only, for now",
+      paragraphs: [
+        "The Vely app is in English. French is not available yet, which matters if you live in Quebec or prefer to date in French.",
+        "You can still write your bio in French. Other members see it exactly as you wrote it, so it tells them which language to use with you.",
+      ],
+    },
+    {
+      heading: "Getting help in Canada",
+      paragraphs: [
+        "Block and report the profile in Vely so our team can act on it.",
+        "Emergency: 911.",
+        "Romance and online fraud: the Canadian Anti-Fraud Centre takes reports on 1-888-495-8501 or through its online system, even when no money was lost. If you sent money, call your bank straight away too.",
+      ],
+    },
+  ],
+  relatedLinks: [
+    {
+      href: "/dating-app-for-couples/",
+      label: "Dating app for couples",
+    },
+    {
+      href: "/dating-app-for-married-couples/",
+      label: "Dating app for married couples",
+    },
+    {
+      href: "/safety/",
+      label: "Safety on Vely",
     },
   ],
   faqs: [
     {
-      question: "Which Canadian cities is Vely available in?",
-      answer:
-        "Vely is available across the entire Canada — Toronto, Vancouver, Montreal, Calgary, Quebec City, Winnipeg, Edmonton, Hamilton, Ottawa, Halifax, Victoria, Kelowna, and everywhere else. GPS-based discovery works wherever you are.",
-    },
-    {
       question: "Is Vely free in Canada?",
-      answer:
-        "Yes. Vely is free to download on Android in Canada. Core features are free. Vely Premium unlocks unlimited likes and see who liked you.",
+      answer: "Discovery, matching and messaging are free, with 30 likes a day. Premium, on 1-week, 1-month, 3-month or 6-month plans, adds unlimited likes and see who liked you, priced in Canadian dollars in Google Play.",
     },
     {
-      question: "Is Vely an alternative to CoupleFriendly in Canada?",
-      answer:
-        "Vely is an open-minded dating app for couples seeking couples. If you're looking for alternatives to CoupleFriendly in Canada, Vely offers GPS-based discovery with mutual matching and no paywall on messaging.",
+      question: "Can I use Vely in French?",
+      answer: "Not yet. The app is in English only.",
     },
     {
-      question: "Can singles in Canada use Vely too?",
-      answer:
-        "Yes. Vely supports singles and couples. Singles can discover other singles, couples, or both based on their preferences.",
+      question: "Do singles and couples see each other?",
+      answer: "Only if they choose to. Singles pick singles, couples or both in their settings.",
     },
     {
-      question: "Is Vely safe to use in Canada?",
-      answer:
-        "Yes. Mutual matching prevents unsolicited messages. In-app blocking and reporting are available. Verification signals help ensure safety. Adults only, 18+.",
+      question: "What if nobody is near me?",
+      answer: "Widen the distance filter. When you reach the end of the nearby profiles, Vely offers to expand the search.",
+    },
+    {
+      question: "How do I delete my account?",
+      answer: "In the app, go to Settings, then Delete Account. Delete it straight away, or schedule deletion in 30 days and cancel any time before then.",
     },
   ],
-  relatedLinks: [
-    { href: "/dating-app-for-singles-in-canada/", label: "Dating app for singles in Canada" },
-    { href: "/dating-app-for-married-couples/", label: "Dating app for married couples" },
-  ],
-  ctaHeading: "Canadian couples — Vely is here.",
-  ctaText:
-    "Download Vely free on Android and discover other couples near you across Canada.",
+  ctaHeading: "Try Vely in Canada.",
+  ctaText: "Free on Android. Join as a single or as a couple.",
 };
 
 export default function DatingAppForCouplesInCanadaPage() {

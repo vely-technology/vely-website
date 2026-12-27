@@ -27,6 +27,14 @@ const MAP = {
   "dating-app-in-pattaya": "dating-app-for-couples",
   // Dec 2026: the Vely vs Feeld post was merged into the Feeld alternative page.
   "blog/vely-vs-feeld": "feeld-alternative",
+  // 24 Dec 2026: one page per country. Each singles page shared most of its text with
+  // the couples page for the same country, so the two were merged (Ghana the other way).
+  "dating-app-for-singles-in-us": "dating-app-for-couples-in-us",
+  "dating-app-for-singles-in-uk": "dating-app-for-couples-in-uk",
+  "dating-app-for-singles-in-canada": "dating-app-for-couples-in-canada",
+  "dating-app-for-singles-in-australia": "dating-app-for-couples-in-australia",
+  "dating-app-for-singles-in-philippines": "dating-app-for-couples-in-philippines",
+  "dating-app-for-couples-in-ghana": "dating-app-for-singles-in-ghana",
 };
 
 for (const [oldPath, target] of Object.entries(MAP)) {

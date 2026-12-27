@@ -51,6 +51,8 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
     title: `${copy.title} | Vely Blog`,
     description: copy.description,
     alternates: { canonical: `${SITE_URL}/blog/category/${category}/` },
+    // Category pages only list posts: keep them out of search, but let Google follow the links.
+    robots: { index: false, follow: true },
     openGraph: { title: copy.title, description: copy.description, url: `${SITE_URL}/blog/category/${category}/` },
   };
 }

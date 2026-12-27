@@ -7,7 +7,7 @@ export const SUPPORT_EMAIL = "hello@joinvely.com";
 export const SOCIAL_LINKS = [
   { label: "YouTube", href: "https://www.youtube.com/@VelyDating" },
   { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61593327690050" },
-  { label: "Instagram", href: "https://www.instagram.com/velydating/" },
+  { label: "Instagram", href: "https://www.instagram.com/velydatingapp/" },
   { label: "Rumble", href: "https://rumble.com/user/velydating" },
   { label: "X", href: "https://x.com/VelyDatingApp" },
 ];

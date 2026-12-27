@@ -3,101 +3,118 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Dating App for Singles in Ghana — Meet People Nearby",
+  title: "Dating App for Singles and Couples in Ghana",
   description:
-    "Vely is the open-minded dating app for singles in Ghana. Meet singles and couples nearby in Accra, Kumasi, Tamale and beyond. Free on Android.",
+    "Vely is an Android dating app for singles and couples in Ghana. Likes are private and chat opens only after a mutual match. Where to get help in Ghana, and what to know before you share.",
   keywords: [
     "dating app for singles in Ghana",
-    "singles dating app Ghana",
-    "singles app Accra",
-    "singles app Kumasi",
-    "singles app Tamale",
-    "meet singles near me Ghana",
-    "open minded singles app Ghana",
-    "Vely Ghana singles",
-    "couples and singles dating Ghana",
+    "dating app Ghana",
+    "dating app Accra",
+    "couples dating app Ghana",
+    "safe dating app Ghana",
   ],
   alternates: { canonical: `${SITE_URL}/dating-app-for-singles-in-ghana/` },
   openGraph: {
-    title: "Dating App for Singles in Ghana | Vely",
+    title: "Dating App for Singles and Couples in Ghana | Vely",
     description:
-      "Open-minded GPS dating for singles in Ghana. Accra, Kumasi, Tamale, Cape Coast and beyond. Mutual matching. Free on Android.",
+      "Join alone or as a couple. Likes are private and chat opens only after a mutual match. Free on Android.",
     url: `${SITE_URL}/dating-app-for-singles-in-ghana/`,
   },
 };
 
 const config: SeoPageConfig = {
-  breadcrumb: "Dating App for Singles in Ghana",
+  breadcrumb: "Dating App for Singles and Couples in Ghana",
   slug: "dating-app-for-singles-in-ghana",
-  eyebrow: "FOR GHANAIAN SINGLES",
-  heroHeading: "Open-minded dating for singles",
-  heroHighlight: "across Ghana.",
-  heroSubtitle:
-    "Vely is the GPS-based dating app for open-minded singles in Ghana. Discover singles and couples in Accra, Kumasi, Tamale, Cape Coast, Takoradi, Ashaiman, and cities everywhere in between.",
-  statValue: "5",
-  statLabel: "Major Ghanaian cities with active Vely communities",
-  whyHeading: "The dating app Ghanaian singles have been waiting for.",
+  eyebrow: "GHANA",
+  heroHeading: "Dating in Ghana,",
+  heroHighlight: "for singles and couples.",
+  heroSubtitle: "Join Vely alone or as a couple, like people privately and chat only when the interest is mutual. Here is how it works in Ghana and where to get help.",
+  statValue: "Free",
+  statLabel: "Discovery, matching and chat",
+  whyHeading: "How Vely works in Ghana.",
   benefits: [
     {
       icon: "compass",
-      title: "Real people, near you",
-      text: "GPS-based discovery surfaces real profiles in your Ghanaian city — not people hundreds of miles away. Find singles and couples in your neighbourhood.",
+      title: "Nearby first",
+      text: "Discovery starts with people within 50 km of you. Outside the big cities, widen the search from the filters.",
     },
     {
       icon: "heart",
-      title: "All connection types welcome",
-      text: "Meet other singles, discover couples, or both. M+M, M+F, F+F — every orientation is supported on Vely. No boxes, no labels, just connection.",
+      title: "Singles and couples",
+      text: "Singles choose to see singles, couples or both. Couples share one profile.",
     },
     {
-      icon: "spark",
-      title: "Mutual matching, always",
-      text: "Both sides must express interest before a conversation opens. No unsolicited messages, ever. Your likes stay private until it's mutual.",
+      icon: "shield",
+      title: "Private likes",
+      text: "Your like stays hidden unless it is returned, and nobody can pay to message you first.",
     },
   ],
   steps: [
     {
-      title: "Download and create your profile",
-      text: "Sign up free on Android. Build your profile in minutes — add photos, interests, and what kind of connections you're looking for.",
+      title: "Get it on Google Play",
+      text: "Vely is for Android. There is no iPhone app yet.",
     },
     {
-      title: "Find people near you",
-      text: "Vely shows you real profiles nearby. Use distance and interest filters to find singles or couples who match your vibe.",
+      title: "Create your profile",
+      text: "Add photos and say what you are looking for. The app is in English.",
     },
     {
-      title: "Match and start a conversation",
-      text: "When someone likes you back, start chatting. Move at your own pace — in app, then in real life when you're ready.",
+      title: "Match before you talk",
+      text: "Chat opens after a mutual like.",
+    },
+  ],
+  contentSections: [
+    {
+      heading: "Getting help in Ghana",
+      paragraphs: [
+        "Report and block the profile in Vely, and keep screenshots of what happened.",
+        "Emergency (police, fire or ambulance): 112. Police: 191 or 18555.",
+        "Online fraud, impersonation or sextortion: the Cyber Security Authority runs a 24-hour line. Call or text 292, WhatsApp 0501603111, or email report@csa.gov.gh.",
+        "If someone you met online asks for money, the Cyber Security Authority advises calling 292 before you send anything.",
+      ],
+    },
+    {
+      heading: "Know the law before you share",
+      paragraphs: [
+        "Consensual same-sex sexual activity is a criminal offence in Ghana, and the Supreme Court upheld that law in July 2024. In December 2026 Parliament passed a bill with harsher penalties, including for promoting LGBTQ+ activity. When this page was written it was waiting for the President's decision.",
+        "Think carefully about what you put in your photos, bio and chats, and only meet people you have got to know and trust.",
+      ],
+    },
+  ],
+  relatedLinks: [
+    {
+      href: "/safety/",
+      label: "Safety on Vely",
+    },
+    {
+      href: "/safe-dating-app-for-women/",
+      label: "Safe dating app for women",
+    },
+    {
+      href: "/dating-app-for-couples/",
+      label: "Dating app for couples",
     },
   ],
   faqs: [
     {
-      question: "Which Ghanaian cities is Vely available in?",
-      answer:
-        "Vely is available across the entire Ghana — Accra, Kumasi, Tamale, Cape Coast, Takoradi, Ashaiman, Tema, and every other city. GPS-based discovery works wherever you are.",
-    },
-    {
       question: "Is Vely free in Ghana?",
-      answer:
-        "Yes. Vely is free to download on Android. Core features including profile creation, discovery, and matching are free to use.",
+      answer: "Yes. Discovery, matching and chat are free, with 30 likes a day. Premium is optional, and Google Play shows the price in your local currency before you pay.",
     },
     {
-      question: "Can singles meet couples on Vely?",
-      answer:
-        "Yes. Vely supports both single and couple profiles. Singles can discover other singles, couples, or both based on their preferences.",
+      question: "Can couples join?",
+      answer: "Yes. Two partners can share one couple profile.",
     },
     {
-      question: "Is Vely an alternative to Feeld in Ghana?",
-      answer:
-        "Vely is an open-minded dating app for singles and couples. If you're looking for alternatives to Feeld in Ghana, Vely offers GPS-based discovery with mutual matching and no paywall on messaging.",
+      question: "Someone I matched with asked me for money. What should I do?",
+      answer: "Do not send it. Report the profile in Vely, and call or text the Cyber Security Authority on 292.",
     },
     {
-      question: "Is Vely safe to use in Ghana?",
-      answer:
-        "Yes. Mutual matching prevents unsolicited messages. In-app blocking and reporting are available. Adults only, 18+.",
+      question: "How do I delete my account?",
+      answer: "In the app, go to Settings, then Delete Account. Delete it straight away, or schedule deletion in 30 days and cancel any time before then.",
     },
   ],
-  ctaHeading: "Ghanaian singles — Vely is here.",
-  ctaText:
-    "Download Vely free on Android and discover open-minded singles and couples near you across Ghana.",
+  ctaHeading: "Try Vely in Ghana.",
+  ctaText: "Free on Android, for singles and couples.",
 };
 
 export default function DatingAppForSinglesInGhanaPage() {

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getIndexablePosts, categorySlug } from "@/lib/blog";
+import { getIndexablePosts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -15,14 +15,13 @@ const ROUTE_UPDATED_AT: Record<string, string> = {
   "/3fun-alternative": "2026-12-15",
   "/nymph-alternative": "2026-12-15",
   "/blog/best-feeld-3fun-nymph-alternatives": "2026-12-15",
-  "/dating-app-for-couples-in-us": "2026-12-15",
-  "/dating-app-for-couples-in-uk": "2026-12-15",
-  "/dating-app-for-couples-in-canada": "2026-12-15",
-  "/dating-app-for-couples-in-australia": "2026-12-15",
-  "/dating-app-for-singles-in-uk": "2026-12-15",
-  "/dating-app-for-singles-in-canada": "2026-12-15",
-  "/dating-app-for-singles-in-australia": "2026-12-15",
-  "/dating-app-for-singles-in-philippines": "2026-12-04",
+  // 24 Dec 2026: one page per country, rewritten for singles and couples.
+  "/dating-app-for-couples-in-us": "2026-12-24",
+  "/dating-app-for-couples-in-uk": "2026-12-24",
+  "/dating-app-for-couples-in-canada": "2026-12-24",
+  "/dating-app-for-couples-in-australia": "2026-12-24",
+  "/dating-app-for-couples-in-philippines": "2026-12-24",
+  "/dating-app-for-singles-in-ghana": "2026-12-24",
   "/best-dating-app-in-india": "2026-12-04",
   "/dating-app-for-married-couples": "2026-12-04",
 };
@@ -38,7 +37,7 @@ const staticRoutes = [
   "/terms",
   "/delete-account",
   "/child-safety",
-  "/socials",
+  // "/socials" is noindex (a list of links only), so it is not in the sitemap.
 ];
 
 const seoRoutes = [
@@ -54,17 +53,11 @@ const seoRoutes = [
   "/open-minded-dating-app",
   "/couples-dating-app",
   "/dating-app-for-couples-in-us",
-  "/dating-app-for-singles-in-us",
   "/dating-app-for-couples-in-uk",
-  "/dating-app-for-singles-in-uk",
   "/dating-app-for-couples-in-canada",
-  "/dating-app-for-singles-in-canada",
   "/singles-and-couples-dating-app",
   "/dating-app-for-couples-in-australia",
-  "/dating-app-for-singles-in-australia",
   "/dating-app-for-couples-in-philippines",
-  "/dating-app-for-singles-in-philippines",
-  "/dating-app-for-couples-in-ghana",
   "/dating-app-for-singles-in-ghana",
   "/dating-app-for-couples-in-india",
   "/dating-app-for-married-couples",
@@ -111,14 +104,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const categories = Array.from(new Set(posts.map((p) => p.category)));
-  const blogCategories: MetadataRoute.Sitemap = categories.map((c) => ({
-    url: `${SITE_URL}/blog/category/${categorySlug(c)}/`,
-    lastModified: SITE_UPDATED_AT,
-    changeFrequency: "weekly",
-    priority: 0.7,
-  }));
-
-  return [...static_, ...seo, ...blogIndex, ...blogCategories, ...blogPosts];
+  // Blog category pages are noindex (they only list posts), so they are not in the sitemap.
+  return [...static_, ...seo, ...blogIndex, ...blogPosts];
 }
 

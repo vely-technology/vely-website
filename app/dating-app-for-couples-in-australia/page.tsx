@@ -3,101 +3,122 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Couples Dating App Australia | Meet Other Couples",
+  title: "Dating App for Singles and Couples in Australia",
   description:
-    "Looking for a couples dating app in Australia? Vely helps couples meet nearby couples and singles in Sydney, Melbourne, Brisbane, Perth, and beyond. Free on Android.",
+    "Vely is an Android dating app for singles and couples in Australia. Join alone or with a shared couple profile, like privately and chat only when it is mutual. Australian help contacts included.",
   keywords: [
+    "dating app for singles in Australia",
     "dating app for couples in Australia",
     "couples dating app Australia",
-    "couples app Sydney",
-    "couples app Melbourne",
-    "couples app Brisbane",
-    "meet couples near me Australia",
-    "open minded dating app Australia",
-    "couples dating app Sydney",
-    "couples app Perth",
-    "Vely Australia",
+    "meet couples Australia",
+    "open minded dating Australia",
   ],
   alternates: { canonical: `${SITE_URL}/dating-app-for-couples-in-australia/` },
   openGraph: {
-    title: "Dating App for Couples in Australia | Vely",
+    title: "Dating App for Singles and Couples in Australia | Vely",
     description:
-      "GPS dating for open-minded couples in Australia. Sydney, Melbourne, Brisbane, Perth and beyond. Mutual matching. Free on Android.",
+      "Join alone or as a couple, like privately and chat only when it is mutual. Free on Android.",
     url: `${SITE_URL}/dating-app-for-couples-in-australia/`,
   },
 };
 
 const config: SeoPageConfig = {
-  breadcrumb: "Dating App for Couples in Australia",
+  breadcrumb: "Dating App for Singles and Couples in Australia",
   slug: "dating-app-for-couples-in-australia",
-  eyebrow: "FOR AUSSIE COUPLES",
-  heroHeading: "Open-minded dating for couples",
-  heroHighlight: "across Australia.",
-  heroSubtitle:
-    "Vely is the GPS-based dating app for open-minded couples in Australia. Discover other couples in Sydney, Melbourne, Brisbane, Perth, Adelaide, Hobart, Darwin, Canberra, and cities everywhere in between.",
-  statValue: "8",
-  statLabel: "Major Australian cities with Vely communities",
-  whyHeading: "The couples app Australian couples have been waiting for.",
+  eyebrow: "AUSTRALIA",
+  heroHeading: "Meet singles and couples",
+  heroHighlight: "near you in Australia.",
+  heroSubtitle: "Vely is an Android dating app for open-minded adults. Join on your own or as a couple with a shared profile, like people privately, and chat only when it is mutual.",
+  statValue: "30",
+  statLabel: "Free likes every day",
+  whyHeading: "Why Australians try Vely.",
   benefits: [
     {
       icon: "compass",
-      title: "Real couples near you in Australia",
-      text: "GPS discovery shows real couple profiles in your Australian city. Whether you're in Sydney, Melbourne, Brisbane, or a smaller city, Vely finds other couples nearby.",
+      title: "Distance you control",
+      text: "Discovery starts at 50 km and you can expand it. That helps in regional areas, where the next town can be a long drive away.",
     },
     {
       icon: "heart",
-      title: "All couple types welcome",
-      text: "M+F, M+M, F+F — every orientation is welcome on Vely. No assumptions about what you're looking for.",
+      title: "Singles who want to meet couples, and the reverse",
+      text: "Singles choose singles, couples or both. Couples join as one profile, whether they are a man and a woman, two men or two women.",
     },
     {
       icon: "shield",
-      title: "Safe and mutual",
-      text: "Both sides match before chatting. Verified profiles, blocking, reporting — all built in. Adults only, 18+.",
+      title: "Mutual or nothing",
+      text: "A like stays private until it is returned. No paid messages and no surprise inbox.",
     },
   ],
   steps: [
     {
-      title: "Create your couple profile",
-      text: "Sign up and build a joint couple profile. Add both partners' details, photos, and what kind of connections you're looking for.",
+      title: "Install on Android",
+      text: "Get Vely from Google Play in Australia. An iPhone app is planned but not available.",
     },
     {
-      title: "Find couples near you",
-      text: "Browse couple profiles nearby. Use filters to find couples who share your interests and relationship style — from major cities to smaller towns.",
+      title: "Build an honest profile",
+      text: "Recent photos and one clear line about what you want get better matches. Couples add both partners and can earn the Couple verified badge.",
     },
     {
-      title: "Match and connect",
-      text: "When another couple likes you back, the chat opens. Connect at your own pace — from a message to meeting in person when you're ready.",
+      title: "Chat after a match",
+      text: "Get to know each other in the app, and video call before you meet.",
+    },
+  ],
+  contentSections: [
+    {
+      heading: "Who to contact in Australia",
+      paragraphs: [
+        "Report and block the profile in Vely first.",
+        "Emergency: 000.",
+        "Dating and romance scams: report them to Scamwatch, which tracks scams and warns others, and to the police if you lost money.",
+        "Intimate images shared, or threatened, without consent: report it to eSafety at esafety.gov.au/report. eSafety can investigate image-based abuse.",
+        "Sexual, domestic or family violence: 1800RESPECT on 1800 737 732, or text 0458 737 732, 24/7.",
+      ],
+    },
+    {
+      heading: "Being blackmailed after a match?",
+      paragraphs: [
+        "If someone threatens to share images of you unless you pay, stop replying and do not pay. Keep screenshots, report the profile in Vely, then contact eSafety.",
+      ],
+    },
+  ],
+  relatedLinks: [
+    {
+      href: "/feeld-alternative/",
+      label: "Vely as a Feeld alternative",
+    },
+    {
+      href: "/nymph-alternative/",
+      label: "Vely as a Nymph alternative",
+    },
+    {
+      href: "/dating-app-for-couples/",
+      label: "Dating app for couples",
+    },
+    {
+      href: "/safety/",
+      label: "Safety on Vely",
     },
   ],
   faqs: [
     {
-      question: "Which Australian cities is Vely available in?",
-      answer:
-        "Vely is available across the entire Australia — Sydney, Melbourne, Brisbane, Perth, Adelaide, Hobart, Darwin, Canberra, Gold Coast, Newcastle, and everywhere else. GPS-based discovery works wherever you are.",
-    },
-    {
       question: "Is Vely free in Australia?",
-      answer:
-        "Yes. Vely is free to download on Android in Australia. Core features are free. Premium unlocks unlimited likes and see who liked you.",
+      answer: "Yes. Free members get discovery, matching, chat and 30 likes a day. Premium adds unlimited likes, see who liked you, priority matching and priority support, and Google Play shows the price in Australian dollars.",
     },
     {
-      question: "Can singles in Australia use Vely too?",
-      answer:
-        "Yes. Vely supports singles and couples. Singles can discover other singles, couples, or both based on their preferences.",
+      question: "Is Vely for singles or only for couples?",
+      answer: "Both. Vely was built for singles and couples, and each person chooses who they see.",
     },
     {
-      question: "Is Vely safe to use in Australia?",
-      answer:
-        "Yes. Mutual matching prevents unsolicited messages. In-app blocking and reporting are available. Adults only, 18+.",
+      question: "Is Vely an alternative to Feeld in Australia?",
+      answer: "It is one option. Our Feeld comparison sets out the differences, with features and prices checked in December 2026.",
+    },
+    {
+      question: "What is a Boost?",
+      answer: "A one-time purchase that shows your profile first to people nearby for 3 hours.",
     },
   ],
-  relatedLinks: [
-    { href: "/dating-app-for-singles-in-australia/", label: "Dating app for singles in Australia" },
-    { href: "/feeld-alternative/", label: "Vely as a Feeld alternative" },
-  ],
-  ctaHeading: "Australian couples — Vely is here.",
-  ctaText:
-    "Download Vely free on Android and discover other couples near you across Australia.",
+  ctaHeading: "Try Vely in Australia.",
+  ctaText: "Free on Android, for singles and couples.",
 };
 
 export default function DatingAppForCouplesInAustraliaPage() {

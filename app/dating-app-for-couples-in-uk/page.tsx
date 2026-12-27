@@ -3,106 +3,124 @@ import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Dating App for Couples in the UK — Meet Other Couples",
+  title: "Dating App for Couples and Singles in the UK",
   description:
-    "Vely is the open-minded dating app for couples in the UK. Meet other couples in London, Manchester, Birmingham and beyond. GPS matching. Free on Android.",
+    "Vely is an Android dating app for couples and singles in the UK. Couples share one profile, likes stay private, and chat opens only after a mutual match. UK reporting contacts included.",
   keywords: [
     "dating app for couples in UK",
     "couples dating app UK",
-    "couples app United Kingdom",
-    "meet couples London",
+    "dating app for singles in UK",
+    "meet couples UK",
     "open minded dating UK",
-    "couples app Manchester",
-    "swinger app UK",
   ],
   alternates: { canonical: `${SITE_URL}/dating-app-for-couples-in-uk/` },
   openGraph: {
-    title: "Dating App for Couples in the UK | Vely",
+    title: "Dating App for Couples and Singles in the UK | Vely",
     description:
-      "GPS dating for open-minded couples in the UK. London, Manchester, Birmingham and beyond. Mutual matching. Free on Android.",
+      "Couples share one profile, singles choose who they see, and chat opens only after a mutual match. Free on Android.",
     url: `${SITE_URL}/dating-app-for-couples-in-uk/`,
   },
 };
 
 const config: SeoPageConfig = {
-  breadcrumb: "Dating App for Couples in the UK",
+  breadcrumb: "Dating App for Couples and Singles in the UK",
   slug: "dating-app-for-couples-in-uk",
-  eyebrow: "FOR UK COUPLES",
-  heroHeading: "Open-minded dating for couples",
-  heroHighlight: "across the United Kingdom.",
-  heroSubtitle:
-    "Vely is the GPS-based dating app for open-minded couples in the UK. Discover other couples in London, Manchester, Birmingham, Bristol, and everywhere in between.",
-  statValue: "GPS",
-  statLabel: "Real profiles near you, anywhere in the UK",
-  whyHeading: "The couples app the UK has been missing.",
+  eyebrow: "UNITED KINGDOM",
+  heroHeading: "A UK dating app where couples",
+  heroHighlight: "and singles share one feed.",
+  heroSubtitle: "Use Vely on your own or as a couple with a joint profile. You only chat with people who liked you back, and you can block or report anyone from their profile or the chat.",
+  statValue: "1",
+  statLabel: "Shared profile per couple, run by both partners",
+  whyHeading: "Why UK members pick Vely.",
   benefits: [
     {
       icon: "compass",
-      title: "Real couples near you in the UK",
-      text: "GPS discovery shows real couple profiles in your UK city. Whether you're in central London or a smaller city, Vely finds people near you.",
+      title: "Distances in km",
+      text: "Vely shows distance in kilometres. The default search of 50 km is roughly 31 miles. If you live somewhere rural, widen it from the filters.",
     },
     {
       icon: "heart",
-      title: "All couple types welcome",
-      text: "M+F, M+M, F+F — every orientation is welcome on Vely. No assumptions about what you're looking for.",
+      title: "Couples of every make-up",
+      text: "A couple can be a man and a woman, two men or two women. Singles choose whether to see singles, couples or both.",
     },
     {
       icon: "shield",
-      title: "Safe and mutual",
-      text: "Both sides match before chatting. Verified profiles, blocking, reporting — all built in.",
+      title: "Private until it is mutual",
+      text: "Nobody sees your like unless they like you too, and there is no way to pay to message first.",
     },
   ],
   steps: [
     {
-      title: "Download free on Android",
-      text: "Available on Google Play in the UK. Create your couple profile in minutes.",
+      title: "Get it on Google Play",
+      text: "Vely is on Android in the UK. The iPhone app is planned, not released.",
     },
     {
-      title: "Find couples near you",
-      text: "GPS-based discovery shows real profiles in your UK city. Filter by distance and interests.",
+      title: "Set up your profile",
+      text: "Add photos, interests and what you want. Couples add both partners; when the partner confirms, the profile gets a Couple verified badge.",
     },
     {
-      title: "Match and connect",
-      text: "When interest is mutual, chat opens. Move at your own pace.",
+      title: "Match and chat",
+      text: "A chat opens after a mutual like. Many people do a quick video call before they meet.",
+    },
+  ],
+  contentSections: [
+    {
+      heading: "Where to report problems in the UK",
+      paragraphs: [
+        "Report and block the profile in Vely first. Then use the right service for what happened.",
+        "Immediate danger: 999. Non-emergency police: 101, which is also the number for fraud in Scotland.",
+        "Fraud and romance scams in England, Wales and Northern Ireland: Report Fraud, which replaced Action Fraud in December 2025, at reportfraud.police.uk or 0300 123 2040.",
+        "Intimate images shared, or threatened, without consent: the Revenge Porn Helpline on 0345 6000 459, for adults 18 and over.",
+        "Domestic abuse: the National Domestic Abuse Helpline, free and open 24 hours, on 0808 2000 247.",
+      ],
+    },
+    {
+      heading: "Looking at Feeld or 3Fun as well?",
+      paragraphs: [
+        "We have written plain comparisons of Vely with Feeld and with 3Fun, with features and prices checked in December 2026. Read them before you choose, and check each app's current prices before you pay.",
+      ],
+    },
+  ],
+  relatedLinks: [
+    {
+      href: "/feeld-alternative/",
+      label: "Vely as a Feeld alternative",
+    },
+    {
+      href: "/3fun-alternative/",
+      label: "Vely as a 3Fun alternative",
+    },
+    {
+      href: "/dating-app-for-married-couples/",
+      label: "Dating app for married couples",
+    },
+    {
+      href: "/dating-tips-for-introverts/",
+      label: "Dating tips for introverts",
     },
   ],
   faqs: [
     {
-      question: "Which UK cities is Vely available in?",
-      answer:
-        "Vely works across the entire UK — London, Manchester, Birmingham, Bristol, Leeds, Edinburgh, Glasgow, Liverpool, and everywhere else. GPS-based discovery works wherever you are.",
-    },
-    {
       question: "Is Vely free in the UK?",
-      answer:
-        "Yes. Free to download on Android. Core features are free. Premium unlocks unlimited likes.",
+      answer: "Yes to download and use. Discovery, matching and chat cost nothing, and free members get 30 likes a day. Premium plans run for 1 week, 1 month, 3 months or 6 months, and Google Play shows the price in pounds before you buy.",
     },
     {
-      question: "Is Vely an alternative to Feeld or 3fun in the UK?",
-      answer:
-        "Vely is an open-minded dating app for singles and couples. If you're looking for alternatives to Feeld or 3fun in the UK, Vely offers GPS-based discovery with mutual matching and no paywall on messaging.",
+      question: "Can singles in the UK meet couples?",
+      answer: "Yes. In discovery settings a single can show singles, couples or both.",
     },
     {
-      question: "Can singles in the UK use Vely too?",
-      answer:
-        "Yes. Vely supports singles and couples. Singles can discover other singles, couples, or both based on their preferences.",
+      question: "Does Vely work outside London?",
+      answer: "Yes, anywhere in the UK you can install it. In quieter areas, widen the distance filter. When you run out of profiles, the app offers to expand the search.",
     },
     {
-      question: "Is Vely safe to use in the UK?",
-      answer:
-        "Yes. Mutual matching prevents unsolicited messages. In-app blocking and reporting are available. Adults only, 18+.",
+      question: "Who can see who liked them for free?",
+      answer: "Single women and couples that include a woman. Everyone else sees their likes with Premium.",
     },
   ],
-  relatedLinks: [
-    { href: "/dating-app-for-singles-in-uk/", label: "Dating app for singles in the UK" },
-    { href: "/dating-app-for-married-couples/", label: "Dating app for married couples" },
-  ],
-  ctaHeading: "UK couples — Vely is here.",
-  ctaText:
-    "Download Vely free on Android and discover open-minded couples near you across the UK.",
+  ctaHeading: "Try Vely in the UK.",
+  ctaText: "Free on Android, for singles and couples. Chat only after a mutual match.",
 };
 
 export default function DatingAppForCouplesInUKPage() {
   return <SeoPage config={config} />;
 }
-
