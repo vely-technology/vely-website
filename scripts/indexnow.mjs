@@ -1,10 +1,12 @@
 // Tell Bing (and other IndexNow engines) which pages changed, right after a deploy.
-// Sends the sitemap URLs whose <lastmod> is within the last DAYS days, so
-// unchanged pages aren't resubmitted on every push.
+// Sends the sitemap URLs whose <lastmod> date is within the last DAYS days, so
+// unchanged pages aren't resubmitted on every push. Dates are compared as whole
+// UTC days: lastmod is midnight, so a time-based cutoff skipped pages changed
+// DAYS days ago (the 2026-12-27 deploy sent nothing for pages dated 2026-12-24).
 // Usage: node scripts/indexnow.mjs   (run by deploy-pages.yml after deploy)
 const SITE = "https://joinvely.com";
 const KEY = process.env.INDEXNOW_KEY;
-const DAYS = Number(process.env.INDEXNOW_DAYS || 3);
+const DAYS = Number(process.env.INDEXNOW_DAYS || 7);
 
 if (!KEY) {
   console.log("INDEXNOW_KEY not set, skipping");
@@ -12,13 +14,13 @@ if (!KEY) {
 }
 
 const xml = await (await fetch(`${SITE}/sitemap.xml`)).text();
-const cutoff = Date.now() - DAYS * 86400000;
+const cutoffDay = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
 const urls = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
   .map(([, block]) => ({
     loc: block.match(/<loc>(.*?)<\/loc>/)?.[1],
     lastmod: block.match(/<lastmod>(.*?)<\/lastmod>/)?.[1],
   }))
-  .filter(({ loc, lastmod }) => loc && lastmod && Date.parse(lastmod) >= cutoff)
+  .filter(({ loc, lastmod }) => loc && lastmod && lastmod.slice(0, 10) >= cutoffDay)
   .map(({ loc }) => loc);
 
 if (urls.length === 0) {
