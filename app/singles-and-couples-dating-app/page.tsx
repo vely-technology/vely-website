@@ -69,6 +69,9 @@ const config: SeoPageConfig = {
       text: "When both sides are interested, the chat opens. Start a real conversation and see where it goes.",
     },
   ],
+  relatedLinks: [
+    { href: "/couples-dating-app/", label: "Couples dating app" },
+  ],
   faqs: [
     {
       question: "Can a single person match with a couple on Vely?",

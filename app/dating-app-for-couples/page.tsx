@@ -89,6 +89,9 @@ const config: SeoPageConfig = {
       text: "When another couple likes you back, the chat opens. Take it at your own pace, in-app.",
     },
   ],
+  relatedLinks: [
+    { href: "/couples-dating-app/", label: "Couples dating app" },
+  ],
   faqs: [
     {
       question: "Can both partners use the same Vely account?",

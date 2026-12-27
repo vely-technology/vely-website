@@ -49,4 +49,6 @@ Before joining, agree on what you will share, what each partner is comfortable w
 - Does it have people in your area?
 - Are the app's expectations and community rules clear?
 
+See also: [Couples dating app](/couples-dating-app/).
+
 [Download Vely on Google Play](https://play.google.com/store/apps/details?id=com.vely.app&utm_source=blog&utm_medium=best_apps&utm_campaign=couples) and create a profile that clearly explains who you are and what you want.
