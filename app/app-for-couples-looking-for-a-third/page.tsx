@@ -110,6 +110,8 @@ const config: SeoPageConfig = {
       text: "When they like you back, the chat opens. Take it at a pace that works for all of you.",
     },
   ],
+  // Guide page: Article schema. datePublished = first commit, dateModified = sitemap lastmod.
+  article: { headline: "Best App for Couples Looking for a Third (2026)", datePublished: "2026-12-19", dateModified: "2026-12-19" },
   faqs: [
     {
       question: "What is the best app for couples looking for a third?",

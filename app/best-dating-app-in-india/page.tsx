@@ -112,6 +112,8 @@ const config: SeoPageConfig = {
       text: "Like privately, match when interest is mutual, and keep the first conversation inside the app.",
     },
   ],
+  // Guide page: Article schema. datePublished = first commit, dateModified = sitemap lastmod.
+  article: { headline: "Best Dating Apps in India (2026) for Singles & Couples", datePublished: "2026-09-05", dateModified: "2026-12-04" },
   faqs: [
     {
       question: "What is the best dating app in India?",

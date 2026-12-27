@@ -88,6 +88,8 @@ const config: SeoPageConfig = {
       text: "Choose public, low-pressure places that make conversation feel natural.",
     },
   ],
+  // Guide page: Article schema. datePublished = first commit, dateModified = sitemap lastmod.
+  article: { headline: "Dating Tips for Introverts - Meet People Without Pressure", datePublished: "2026-09-05", dateModified: "2026-11-12" },
   faqs: [
     {
       question: "What is the best dating tip for introverts?",

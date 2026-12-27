@@ -3,6 +3,7 @@ import { Icon } from "@/components/icons";
 import { StoreButton, IosBadge } from "@/components/store-button";
 import { PhoneShowcase } from "@/components/phone-showcase";
 import { SITE_URL } from "@/lib/site";
+import { OG_IMAGE } from "@/lib/seo";
 import { DesktopInstall } from "@/components/desktop-install";
 
 export interface SeoPageConfig {
@@ -36,6 +37,11 @@ export interface SeoPageConfig {
   comparisonTable?: { heading: string; intro?: string; columns: string[]; rows: string[][] };
   /** FAQ items */
   faqs: { question: string; answer: string }[];
+  /**
+   * Only for guide-style pages: adds Article schema. datePublished is when the page was
+   * first added (git history); dateModified must match the page's sitemap lastmod.
+   */
+  article?: { headline: string; datePublished: string; dateModified: string };
   /** Final CTA heading */
   ctaHeading: string;
   /** Final CTA subtext */
@@ -44,7 +50,7 @@ export interface SeoPageConfig {
 
 export function SeoPage({ config }: { config: SeoPageConfig }) {
   const { slug, eyebrow, heroHeading, heroHighlight, heroSubtitle, statValue, statLabel,
-    whyHeading, benefits, steps, contentSections = [], relatedLinks = [], comparisonTable, faqs, ctaHeading, ctaText, breadcrumb } = config;
+    whyHeading, benefits, steps, contentSections = [], relatedLinks = [], comparisonTable, faqs, ctaHeading, ctaText, breadcrumb, article } = config;
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -63,6 +69,18 @@ export function SeoPage({ config }: { config: SeoPageConfig }) {
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
       { "@type": "ListItem", position: 2, name: breadcrumb, item: `${SITE_URL}/${slug}/` },
     ],
+  };
+
+  const articleSchema = article && {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.headline,
+    image: OG_IMAGE.url,
+    datePublished: article.datePublished,
+    dateModified: article.dateModified,
+    author: { "@type": "Organization", name: "Vely Team", url: SITE_URL },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}/${slug}/`,
   };
 
   return (
@@ -283,6 +301,12 @@ export function SeoPage({ config }: { config: SeoPageConfig }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {articleSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        />
+      )}
     </main>
   );
 }
