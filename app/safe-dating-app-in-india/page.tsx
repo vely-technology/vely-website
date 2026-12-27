@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Safe Dating App in India — Vely Puts You in Control",
   description:
-    "Vely is a safe dating app in India built on mutual matching, verification signals, in-app blocking, and clear community standards. Adults-only 18+. Free on Android.",
+    "Vely is a dating app in India built on mutual matching, verification signals, in-app blocking and clear community rules. 18+ only.",
   keywords: [
     "safe dating app in India",
     "safe dating app",

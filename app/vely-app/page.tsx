@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Vely App: What It Is, Pricing, Premium and How It Works",
   description:
-    "Vely is a free Android dating app for singles and couples. Key facts in one place: what is free, Vely Premium plans, the invite-a-friend free week, safety and how to download it.",
+    "Vely is a free Android dating app for singles and couples. See what is free, what Premium adds, how safety works and how to download it.",
   keywords: [
     "Vely",
     "Vely app",

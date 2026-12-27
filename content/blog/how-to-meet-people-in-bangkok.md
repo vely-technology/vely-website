@@ -2,6 +2,7 @@
 title: "How to Meet People in Bangkok: A Practical Guide for Singles and Couples"
 seoTitle: "How to Meet People in Bangkok: A Practical Guide"
 description: "Bangkok is one of Asia's most social cities, but meeting genuine connections takes more than just showing up. Here's a practical guide for singles and couples looking to build a real social life in the city."
+seoDescription: "Bangkok is a social city, but real connections take more than showing up. A practical guide for singles and couples building a social life."
 publishedAt: "2026-08-26"
 category: "City Guides"
 tags: ["Bangkok", "Thailand", "city guide", "singles", "couples"]

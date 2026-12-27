@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Dating App for Couples — Discover Other Couples Together",
   description:
-    "Vely is the dating app built for couples. Meet other couples nearby, make new friends, and discover shared experiences — safely, mutually, and on your terms. Free on Android.",
+    "Vely is the dating app built for couples. Meet other couples nearby, make new friends and explore together, on your terms. Free on Android.",
   keywords: [
     "dating app for couples",
     "couples dating app India",

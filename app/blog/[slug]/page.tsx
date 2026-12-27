@@ -27,7 +27,7 @@ export async function generateMetadata({
 
   return {
     title: post.seoTitle ?? post.title,
-    description: post.description,
+    description: post.seoDescription ?? post.description,
     authors: [{ name: post.author }],
     robots: post.indexable ? undefined : { index: false, follow: true },
     alternates: { canonical: `${SITE_URL}/blog/${post.slug}/` },
@@ -35,7 +35,7 @@ export async function generateMetadata({
       type: "article",
       siteName: "Vely",
       title: post.title,
-      description: post.description,
+      description: post.seoDescription ?? post.description,
       url: `${SITE_URL}/blog/${post.slug}/`,
       publishedTime: post.publishedAt,
       authors: [post.author],
@@ -46,7 +46,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: post.title,
-      description: post.description,
+      description: post.seoDescription ?? post.description,
     },
   };
 }

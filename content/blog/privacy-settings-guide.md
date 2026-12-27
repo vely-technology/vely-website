@@ -2,6 +2,7 @@
 title: "Dating App Privacy Settings You Should Enable (and What Each One Protects)"
 seoTitle: "Dating App Privacy Settings You Should Enable"
 description: "A walkthrough of the privacy settings worth turning on in any dating app: location precision, photo controls, discovery visibility, screenshots, notifications and account data."
+seoDescription: "The privacy settings worth turning on in any dating app: location precision, photo controls, discovery visibility, screenshots and data."
 publishedAt: "2026-11-14"
 category: "Safety"
 tags: ["privacy", "settings", "data protection", "location", "safety"]

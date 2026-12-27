@@ -1,6 +1,7 @@
 ---
 title: "Why You Should Video Call Before Meeting a Match in Person"
 description: "A 15-minute video call before a first date confirms the person is real, checks the vibe, and saves a wasted evening. How to suggest it, what to look for, and how couples can do it."
+seoDescription: "A 15-minute video call before a first date confirms the person is real and saves a wasted evening. How to suggest it and what to look for."
 publishedAt: "2026-10-01"
 category: "Safety"
 tags: ["video call", "verification", "screening", "first date", "safety"]

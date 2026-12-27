@@ -2,6 +2,7 @@
 title: "What Is a Throuple? Meaning, Relationship Structure, and Real-Life Questions"
 seoTitle: "What Is a Throuple? Meaning and How It Works"
 description: "Learn what a throuple is, how it differs from a triad or polyamory, and how three people can build trust, boundaries, communication, and an everyday life together."
+seoDescription: "Learn what a throuple is, how it differs from a triad or polyamory, and how three people build trust, boundaries and everyday life."
 publishedAt: "2026-11-10"
 category: "Couples"
 tags: ["throuple", "triad", "polyamory", "relationships"]

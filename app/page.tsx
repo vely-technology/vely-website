@@ -12,7 +12,7 @@ import { faqs, locationLinks } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Vely App - Dating App for Couples & Singles",
   description:
-    "Vely is the dating app where couples and singles meet together. One shared couple profile, GPS discovery, private likes, chat only after a mutual match. Free on Android.",
+    "Vely is the dating app where couples and singles meet together. Shared couple profiles, private likes, and chat only after a mutual match.",
   alternates: { canonical: "https://joinvely.com/" },
   openGraph: {
     title: "Vely App - Dating App for Couples & Singles",

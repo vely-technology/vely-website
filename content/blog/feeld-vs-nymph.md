@@ -1,6 +1,7 @@
 ---
 title: "Feeld vs Nymph: Which Open-Minded Dating App Fits You in 2026?"
 description: "Feeld vs Nymph compared: who each app is for, how role preference and desires work, couples support, pricing, safety, and a third option for singles and couples."
+seoDescription: "Feeld vs Nymph compared: who each app is for, how desires and roles work, couples support, pricing, safety, and a third option."
 publishedAt: "2026-11-12"
 category: "Couples"
 tags: ["Feeld vs Nymph", "Nymph vs Feeld", "Feeld alternative", "Nymph alternative", "open-minded dating", "couples"]

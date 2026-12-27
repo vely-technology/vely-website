@@ -2,6 +2,7 @@
 title: "Building a Social Life in Pattaya: A Guide for Singles and Couples"
 seoTitle: "Social Life in Pattaya: Singles & Couples Guide"
 description: "Pattaya is more than its reputation. For singles and couples looking to build genuine social connections in the city, here's what actually works — online and offline."
+seoDescription: "Pattaya is more than its reputation. How singles and couples can build genuine social connections in the city, online and offline."
 publishedAt: "2026-08-27"
 category: "City Guides"
 tags: ["Pattaya", "Thailand", "city guide", "singles", "couples", "expats"]

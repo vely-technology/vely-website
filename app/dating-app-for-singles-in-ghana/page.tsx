@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Dating App for Singles and Couples in Ghana",
   description:
-    "Vely is an Android dating app for singles and couples in Ghana. Likes are private and chat opens only after a mutual match. Where to get help in Ghana, and what to know before you share.",
+    "An Android dating app for singles and couples in Ghana. Private likes, mutual-match chat, and where to get help if something goes wrong.",
   keywords: [
     "dating app for singles in Ghana",
     "dating app Ghana",

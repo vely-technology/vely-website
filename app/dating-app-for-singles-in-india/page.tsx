@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Dating App for Singles in India — Meet Real People on Vely",
   description:
-    "Looking for a dating app for singles in India? Vely helps Indian singles discover meaningful connections, friendships, and relationships nearby. Free on Android.",
+    "Looking for a dating app for singles in India? Discover connections, friendships and relationships nearby with Vely. Free on Android.",
   keywords: [
     "dating app for singles in India",
     "Indian dating app",

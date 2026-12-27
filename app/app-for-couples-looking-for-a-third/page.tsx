@@ -8,7 +8,7 @@ const SLUG = "app-for-couples-looking-for-a-third";
 export const metadata: Metadata = pageMetadata({
   title: "Best App for Couples Looking for a Third (2026)",
   description:
-    "Looking for a third as a couple? Compare Vely, Feeld and 3Fun on shared couple profiles, who can message you, what is free and verification. Vely is free on Android.",
+    "Looking for a third as a couple? Compare Vely, Feeld and 3Fun on couple profiles, who can message you, what is free and verification.",
   keywords: [
     "app for couples looking for a third",
     "best app for couples looking for a third",

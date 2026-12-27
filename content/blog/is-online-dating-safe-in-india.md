@@ -1,6 +1,7 @@
 ---
 title: "Is Online Dating Safe in India? A Practical Guide for 2026"
 description: "Online dating in India has grown rapidly, but so have the risks. Here's an honest, practical guide to staying safe — from choosing the right app to meeting someone in person."
+seoDescription: "Online dating in India has grown, and so have the risks. A practical guide to staying safe, from choosing an app to meeting in person."
 publishedAt: "2026-08-18"
 category: "Safety"
 tags: ["safety", "India", "online dating", "guide", "worldwide"]
