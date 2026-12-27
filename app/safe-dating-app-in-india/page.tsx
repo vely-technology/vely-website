@@ -1,8 +1,9 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Safe Dating App in India — Vely Puts You in Control",
   description:
     "Vely is a safe dating app in India built on mutual matching, verification signals, in-app blocking, and clear community standards. Adults-only 18+. Free on Android.",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
       "Vely is designed for safety from the ground up — mutual matching, verification, blocking, and adult-only community rules. Free on Android.",
     url: `${SITE_URL}/safe-dating-app-in-india/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "Safe Dating App in India",

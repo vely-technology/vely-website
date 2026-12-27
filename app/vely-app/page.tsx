@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Vely App: What It Is, Pricing, Premium and How It Works",
   description:
     "Vely is a free Android dating app for singles and couples. Key facts in one place: what is free, Vely Premium plans, the invite-a-friend free week, safety and how to download it.",
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
       "Download Vely on Google Play for open-minded dating, GPS discovery, mutual matching, and real-time chat.",
     url: `${SITE_URL}/vely-app/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "Vely App",

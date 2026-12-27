@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getIndexablePosts, categorySlug, formatDate } from "@/lib/blog";
 import { Icon } from "@/components/icons";
 import { StoreButton } from "@/components/store-button";
+import { pageMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 const CATEGORY_COPY: Record<string, { title: string; description: string }> = {
@@ -47,14 +48,14 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const name = resolveCategory(category);
   if (!name) return { title: "Category not found" };
   const copy = CATEGORY_COPY[name] ?? { title: `${name} articles`, description: `Vely blog articles about ${name.toLowerCase()}.` };
-  return {
+  return pageMetadata({
     title: `${copy.title} | Vely Blog`,
     description: copy.description,
     alternates: { canonical: `${SITE_URL}/blog/category/${category}/` },
     // Category pages only list posts: keep them out of search, but let Google follow the links.
     robots: { index: false, follow: true },
     openGraph: { title: copy.title, description: copy.description, url: `${SITE_URL}/blog/category/${category}/` },
-  };
+  });
 }
 
 export default async function BlogCategoryPage({ params }: { params: Promise<{ category: string }> }) {

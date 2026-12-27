@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Best Dating Apps in India (2026) for Singles & Couples",
   description:
     "What to look for in a dating app in India in 2026: real profiles nearby, mutual matching, safety tools for women, and couple profiles. Vely is free on Android.",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
       "Meet nearby singles and couples in India with mutual matching, profile controls, and in-app chat.",
     url: `${SITE_URL}/best-dating-app-in-india/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "Best Dating App in India",

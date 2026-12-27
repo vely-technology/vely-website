@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { preload } from "react-dom";
@@ -8,7 +9,7 @@ import { PhoneShowcase } from "@/components/phone-showcase";
 import { DesktopInstall } from "@/components/desktop-install";
 import { faqs, locationLinks } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Vely App - Dating App for Couples & Singles",
   description:
     "Vely is the dating app where couples and singles meet together. One shared couple profile, GPS discovery, private likes, chat only after a mutual match. Free on Android.",
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
       "Couples and singles, meet together. Joint couple profiles, mutual matching, verified profiles. Free on Android.",
     url: "https://joinvely.com",
   },
-};
+});
 
 const steps = [
   { title: "Show up as yourself", text: "Create a single profile, or one joint profile with your partner. Add photos, interests and what you're open to." },

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Dating App for Couples and Singles in Canada",
   description:
     "Vely is an Android dating app for couples and singles in Canada. Couples share one profile, likes are private, and chat opens after a mutual match. Note: the app is in English only.",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
       "Couples share one profile and singles choose who they see. A conversation starts only after both say yes. Free on Android.",
     url: `${SITE_URL}/dating-app-for-couples-in-canada/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "Dating App for Couples and Singles in Canada",

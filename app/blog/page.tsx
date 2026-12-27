@@ -1,11 +1,12 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { getIndexablePosts, categorySlug, type PostCategory } from "@/lib/blog";
 import { Icon } from "@/components/icons";
 import { SITE_URL } from "@/lib/site";
 import { BlogBrowser } from "@/components/blog-browser";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Blog — Dating Tips, Safety Guides & City Stories",
   description:
     "Advice, guides, and stories for singles and couples — from safety tips to city date ideas. The Vely blog covers connection, safety, and social discovery in India and beyond.",
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
     description: "Dating tips, safety guides, city stories, and more from the team behind Vely.",
     url: `${SITE_URL}/blog/`,
   },
-};
+});
 
 const CATEGORIES: PostCategory[] = ["Couples", "Singles", "Safety", "City Guides", "Tips"];
 

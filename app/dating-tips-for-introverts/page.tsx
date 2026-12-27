@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Dating Tips for Introverts - Meet People Without Pressure",
   description:
     "Practical dating tips for introverts: better profiles, first messages, safer first dates, and how Vely helps you match and chat at your own pace.",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
       "Meet people without pressure using better profiles, mutual matching, and practical first-date habits.",
     url: `${SITE_URL}/dating-tips-for-introverts/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "Dating Tips for Introverts",

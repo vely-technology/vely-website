@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SeoPage, type SeoPageConfig } from "@/components/seo-page";
 import { SITE_URL } from "@/lib/site";
 
 const SLUG = "app-for-couples-looking-for-a-third";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Best App for Couples Looking for a Third (2026): Vely vs Feeld vs 3Fun",
   description:
     "Looking for a third as a couple? Compare Vely, Feeld and 3Fun on shared couple profiles, who can message you, what is free and verification. Vely is free on Android.",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
       "One shared couple profile, chat only after a mutual match, and partner-confirmed couple profiles. How Vely compares with Feeld and 3Fun.",
     url: `${SITE_URL}/${SLUG}/`,
   },
-};
+});
 
 const config: SeoPageConfig = {
   breadcrumb: "App for Couples Looking for a Third",

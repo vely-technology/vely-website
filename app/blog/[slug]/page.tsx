@@ -33,6 +33,7 @@ export async function generateMetadata({
     alternates: { canonical: `${SITE_URL}/blog/${post.slug}/` },
     openGraph: {
       type: "article",
+      siteName: "Vely",
       title: post.title,
       description: post.description,
       url: `${SITE_URL}/blog/${post.slug}/`,
