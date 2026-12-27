@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run build"
+    "check:seo": "node scripts/check-seo-output.mjs",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run build && npm run check:seo"
   },
   "dependencies": {
     "@fontsource/lato": "latest",
