@@ -1,8 +1,9 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { LegalPage } from "@/components/legal-page";
 import { SITE_URL, SUPPORT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Child Safety Standards", description: "Vely's standards for preventing underage access and child sexual abuse and exploitation.", alternates: { canonical: `${SITE_URL}/child-safety/` } };
+export const metadata: Metadata = pageMetadata({ title: "Child Safety Standards", description: "Vely's standards for preventing underage access and child sexual abuse and exploitation.", alternates: { canonical: `${SITE_URL}/child-safety/` } });
 
 export default function ChildSafetyPage() {
   return <main id="main-content"><LegalPage title="Child Safety Standards" description="Vely is an adults-only platform with zero tolerance for child sexual abuse and exploitation.">

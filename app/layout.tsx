@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "Vely App - Open-Minded Dating for Singles & Couples",
     description:
       "GPS-based dating for singles and couples. Mutual matching, verified profiles, all orientations welcome. Free on Android.",
-    url: SITE_URL,
+    // No url here: pages set og:url to their own canonical (lib/seo.ts pageMetadata).
     images: [
       {
         url: `${SITE_URL}/og-image.png`,

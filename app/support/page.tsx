@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
@@ -6,12 +7,12 @@ import { SITE_URL, SUPPORT_EMAIL } from "@/lib/site";
 import { TrackedEmail } from "@/components/tracked-link";
 import { SupportContactForm } from "@/components/support-contact-form";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Vely App Support - Account, Login, Billing & Deletion Help",
   description:
     "Get help with the Vely app, including account login, OTP codes, profile setup, discovery, matches, subscriptions, safety, and account deletion.",
   alternates: { canonical: `${SITE_URL}/support/` },
-};
+});
 
 const topics = [
   ["Account and login", "Vely sends a one-time code to your email. Check spam, confirm the email address, and wait before requesting another code. Never share an OTP with anyone."],
